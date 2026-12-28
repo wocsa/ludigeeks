@@ -1,3 +1,12 @@
+---
+layout: "default"
+lang: "en"
+translation_key: "projects/secret_box/README.md"
+permalink: "/projects/secret_box/"
+translation_status: "source"
+content_version: "1.0"
+title: "Secret Box"
+---
 # Activity Sheet: Secret Box
 
 ## 🎯 General Objective

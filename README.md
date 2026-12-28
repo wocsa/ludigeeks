@@ -1,4 +1,17 @@
+---
+layout: "default"
+lang: "en"
+translation_key: "README.md"
+permalink: "/"
+translation_status: "source"
+content_version: "1.0"
+title: "LudiGeeks"
+---
 # LudiGeeks 
+
+[English](README.md) · [Français](i18n/fr/README.md) · [Español](i18n/es/README.md) · [Português (Brasil)](i18n/pt-BR/README.md)
+
+[Help translate LudiGeeks](i18n/README.md).
 
 LudiGeeks project aims to create and provice activities for everyone that can read - write - count to discover and understand cybersecurity topics by funny hands'on maker activities.
 

@@ -1,0 +1,20 @@
+title: LudiGeeks
+description: Hands-on cybersecurity education by WOCSA
+url: https://wocsa.github.io
+baseurl: /ludigeeks
+locale: en
+lang: en
+markdown: kramdown
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - scripts
+  - Gemfile
+  - Gemfile.lock
+  - .github
+  - tests

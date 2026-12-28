@@ -1,3 +1,12 @@
+---
+layout: "default"
+lang: "en"
+translation_key: "projects/mininternet/README.md"
+permalink: "/projects/mininternet/"
+translation_status: "source"
+content_version: "1.0"
+title: "MinInternet"
+---
 # Activity Sheet: The Minimal Internet (MiniInternet)
 
 ## 🎯 Objectives

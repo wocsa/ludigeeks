@@ -1,3 +1,12 @@
+---
+layout: "default"
+lang: "en"
+translation_key: "projects/secret_code/README.md"
+permalink: "/projects/secret_code/"
+translation_status: "source"
+content_version: "1.0"
+title: "Secret Code"
+---
 # Activity Sheet: Secret Codes
 
 ## 🎯 Objectives

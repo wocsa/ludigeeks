@@ -1,0 +1,36 @@
+en:
+  label: English
+  home: Home
+  language: Language
+  pending: Translation in preparation
+  outdated: Translation may be out of date
+  version: Version
+  source: English source
+  edit: Edit this page on GitHub
+fr:
+  label: Français
+  home: Accueil
+  language: Langue
+  pending: Traduction en préparation
+  outdated: Traduction à mettre à jour
+  version: Version
+  source: Source anglaise
+  edit: Modifier cette page sur GitHub
+pt-BR:
+  label: Português (Brasil)
+  home: Início
+  language: Idioma
+  pending: Tradução em preparação
+  outdated: Tradução a atualizar
+  version: Versão
+  source: Fonte em inglês
+  edit: Editar esta página no GitHub
+es:
+  label: Español
+  home: Inicio
+  language: Idioma
+  pending: Traducción en preparación
+  outdated: Traducción pendiente de actualización
+  version: Versión
+  source: Fuente en inglés
+  edit: Editar esta página en GitHub

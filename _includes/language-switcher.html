@@ -1,0 +1,18 @@
+{% assign locale = page.lang | default: 'en' %}
+{% assign words = site.data.languages[locale] %}
+{% assign key = page.translation_key | default: 'README.md' %}
+<nav class="languages" aria-label="{{ words.language | escape }}">
+  <span>{{ words.language }}:</span>
+  {% for language in site.data.languages %}
+    {% assign code = language[0] %}
+    {% assign strings = language[1] %}
+    {% assign counterpart = site.pages | where: 'translation_key', key | where: 'lang', code | first %}
+    {% if counterpart %}
+      {% if code == locale %}
+        <span lang="{{ code }}" aria-current="page" class="selected">{{ strings.label }}</span>
+      {% else %}
+        <a href="{{ counterpart.url | relative_url }}?lang={{ code | url_encode }}" hreflang="{{ code }}" lang="{{ code }}"{% if counterpart.translation_status == 'pending' %} title="{{ strings.pending | escape }}"{% endif %}>{{ strings.label }}{% if counterpart.translation_status == 'pending' %} *{% endif %}</a>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+</nav>

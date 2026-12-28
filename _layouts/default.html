@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% assign key = page.translation_key | default: 'README.md' %}
+  {% assign matches = site.pages | where: 'translation_key', key %}
+  {% for variant in matches %}{% if variant.translation_status != 'pending' %}
+  <link rel="alternate" hreflang="{{ variant.lang }}" href="{{ variant.url | absolute_url }}">
+  {% endif %}{% endfor %}
+  <link rel="stylesheet" href="{{ '/assets/css/ludigeeks.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/language.js' | relative_url }}"></script>
+</head>
+<body data-locale="{{ page.lang | default: 'en' }}" data-site-base="{{ site.baseurl }}" data-page-key="{{ key | escape }}">
+  {% assign locale = page.lang | default: 'en' %}
+  {% assign words = site.data.languages[locale] | default: site.data.languages.en %}
+  {% assign locale_home = site.pages | where: 'translation_key', 'README.md' | where: 'lang', locale | first %}
+  <header class="site-header">
+    <a class="brand" href="{{ locale_home.url | default: '/' | relative_url }}">LudiGeeks</a>
+    {% include language-switcher.html %}
+  </header>
+  <main class="markdown-body">
+    {% if page.translation_status == 'pending' %}
+    <aside class="notice" role="note">{{ words.pending }}. <a href="{{ page.source_url }}">{{ words.source }}</a>.</aside>
+    {% elsif page.translation_status == 'outdated' %}
+    <aside class="notice" role="note">{{ words.outdated }}. <a href="{{ page.source_url }}">{{ words.source }}</a>.</aside>
+    {% endif %}
+    {{ content }}
+    {% if page.content_version %}
+      <small class="version">{{ words.version }} {{ page.content_version }}{% if page.translation_version %} • {{ page.lang }} {{ page.translation_version }}{% endif %}</small>
+    {% endif %}
+  </main>
+  <footer>
+    <a href="https://github.com/wocsa/ludigeeks/blob/master/{{ page.path }}">{{ words.edit }}</a>
+    · <a href="https://www.wocsa.org/">WOCSA</a>
+  </footer>
+</body>
+</html>

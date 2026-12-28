@@ -1,3 +1,12 @@
+---
+layout: "default"
+lang: "en"
+translation_key: "docs/CONTRIBUTE.md"
+permalink: "/docs/CONTRIBUTE.html"
+translation_status: "source"
+content_version: "1.0"
+title: "Contributing to LudiGeeks"
+---
 # Contributing to Ludigeeks
 
 Welcome to **Ludigeeks**! Our mission is to educate and raise awareness about digital security through **fun and interactive activities**. This guide provides a **structured approach** to creating and facilitating activities contribution.
@@ -35,3 +44,8 @@ Ludigeeks follows a structured methodology for Activity design. To understand th
 ### 📢 **4. Spread the Word**
 - Share **Ludigeeks** with educators, cybersecurity experts, and facilitators.
 - Promote our methodology at **tech and security events**.
+
+
+### 🌍 Translate an existing activity
+
+Follow the [internationalization guide](../i18n/README.md). Localized Markdown belongs under `i18n/<language-tag>/`; keep shared code and images in their existing project locations. Use a pull request for translations and a native-language review before marking them published.
