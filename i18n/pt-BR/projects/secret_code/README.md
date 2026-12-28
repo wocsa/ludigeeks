@@ -5,7 +5,7 @@ translation_key: "projects/secret_code/README.md"
 permalink: "/pt-BR/projects/secret_code/"
 translation_status: "published"
 content_version: "1.0"
-translation_version: "1.0.0"
+translation_version: "1.0.1"
 source_commit: "973964c9a10223c84d7c90ad012acbe9d54bf512"
 source_blob: "30b0c7c34acbdb2039c988a3ab86e8d1b3c08d77"
 source_url: "https://wocsa.github.io/ludigeeks/projects/secret_code/"
@@ -49,9 +49,15 @@ review_status: "community-review-pending"
 - Cada participante recebe um **disco da cifra de César**.
 - São formadas duplas, e cada dupla **escolhe um deslocamento** no alfabeto.
 - Os integrantes das duplas **se separam**, e um deles escreve uma **mensagem criptografada** para o parceiro.
-  - ✅ *Critério de sucesso:* a mensagem deve ser uma **frase completa**, escrita corretamente em francês.
+  - ✅ *Critério de sucesso:* a mensagem deve ser uma **frase completa**, escrita corretamente em português brasileiro.
 - O destinatário **decifra a mensagem** e verifica sua exatidão com o remetente.
 - Em seguida, as duplas **trocam suas mensagens com outras duplas** e tentam **decifrar** uma mensagem de outra equipe.
+
+> **Nota para a turma**
+>
+> Os dados de frequência abaixo se referem ao francês e não representam o português brasileiro. Eles foram mantidos como exemplo histórico da oficina original.
+>
+> A cifra de César é uma cifra histórica usada aqui para fins educativos. Não a use para proteger dados reais.
 
 #### **🔍 Truque de decifração**
 - Identifique a **letra mais frequente** na mensagem.
