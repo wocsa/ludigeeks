@@ -7,6 +7,8 @@ en:
   version: Version
   source: English source
   edit: Edit this page on GitHub
+  contribute: How to Contribute
+  review_pending: Translation published; community review is welcome.
 fr:
   label: Français
   home: Accueil
@@ -16,6 +18,8 @@ fr:
   version: Version
   source: Source anglaise
   edit: Modifier cette page sur GitHub
+  contribute: Comment contribuer
+  review_pending: Traduction publiée ; relecture par la communauté bienvenue.
 pt-BR:
   label: Português (Brasil)
   home: Início
@@ -25,6 +29,8 @@ pt-BR:
   version: Versão
   source: Fonte em inglês
   edit: Editar esta página no GitHub
+  contribute: Como contribuir
+  review_pending: Tradução publicada; a revisão pela comunidade é bem-vinda.
 es:
   label: Español
   home: Inicio
@@ -34,3 +40,5 @@ es:
   version: Versión
   source: Fuente en inglés
   edit: Editar esta página en GitHub
+  contribute: Cómo contribuir
+  review_pending: Traducción publicada; se agradece la revisión por parte de la comunidad.

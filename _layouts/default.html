@@ -18,6 +18,8 @@
   {% assign locale_home = site.pages | where: 'translation_key', 'README.md' | where: 'lang', locale | first %}
   <header class="site-header">
     <a class="brand" href="{{ locale_home.url | default: '/' | relative_url }}">LudiGeeks</a>
+    {% assign contribution = site.pages | where: 'translation_key', 'docs/HOW-TO-CONTRIBUTE.md' | where: 'lang', locale | first %}
+    <a class="contribute-link" href="{{ contribution.url | relative_url }}">{{ words.contribute }}</a>
     {% include language-switcher.html %}
   </header>
   <main class="markdown-body">
@@ -26,6 +28,7 @@
     {% elsif page.translation_status == 'outdated' %}
     <aside class="notice" role="note">{{ words.outdated }}. <a href="{{ page.source_url }}">{{ words.source }}</a>.</aside>
     {% endif %}
+    {% if page.review_status == 'community-review-pending' %}<aside class="notice" role="note">{{ words.review_pending }}</aside>{% endif %}
     {{ content }}
     {% if page.content_version %}
       <small class="version">{{ words.version }} {{ page.content_version }}{% if page.translation_version %} • {{ page.lang }} {{ page.translation_version }}{% endif %}</small>
@@ -34,6 +37,7 @@
   <footer>
     <a href="https://github.com/wocsa/ludigeeks/blob/master/{{ page.path }}">{{ words.edit }}</a>
     · <a href="https://www.wocsa.org/">WOCSA</a>
+    · <a href="https://github.com/wocsa/ludigeeks/blob/master/LICENSE">GNU GPL v3</a>
   </footer>
 </body>
 </html>
